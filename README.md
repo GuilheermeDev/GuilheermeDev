@@ -1,4 +1,4 @@
-<h1 align="center">
+﻿<h1 align="center">
   Hello there, I'm Guilherme!
   <img width="60" align="center" src="https://media.tenor.com/V1f62JgjcEsAAAAj/vibe-squirtle-tristan.gif">
 </h1>
@@ -36,6 +36,16 @@ I have solid experience in requirements analysis, manual and automated testing, 
 | May 2020 – Oct 2020 | Software Developer (Intern), C# / .NET Framework | Xenon Software |
 
 At **DevSquad** I review requirements, build and maintain manual and automated test suites (regression included), track bugs in Jira with reproduction steps and evidence, and take part in Scrum/Kanban ceremonies.
+
+## ▪️ Featured projects
+
+| Project | Stack & QA highlights | Link |
+|---|---|---|
+| **SideQuest** | Full-stack **Next.js 15 / TypeScript / Prisma** app backed by **17+ Playwright specs** (E2E, REST API, HTTP 415 upload checks, JSON contracts, auto-teardown fixtures, `page.route` 500 mocks) + split **GitHub Actions** CI | Private repo |
+| **gTune** | Lightweight, anti-cheat safe Windows 10/11 desktop & in-game media overlay (**Python / PyQt6**) with Python E2E tests and multi-monitor/DPI validation | [GitHub Releases](https://github.com/GuilheermeDev/gTune-Release/releases) |
+| **Gestão Marcenaria** | Custom **C# .NET 8 WPF + SQLite** desktop ERP with technical PDF parser and **3 xUnit suites** (core math, E2E, isolated fake HTTP server for cloud sync & auto-update) | Private repo |
+| **Marcenaria Nova Era** | Responsive corporate website in production with cross-device UI, typography, and performance validation | [marcenarianovaera.com.br](https://marcenarianovaera.com.br/) |
+| **Stremio SubSync** | Local **Node.js + FFmpeg** subtitle ranking & audio-sync engine validated by automated tests (`sync.test.js`) with graceful fallback | Private repo |
 
 ## ▪️ Tech stack
 
