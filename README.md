@@ -1,4 +1,4 @@
-﻿<h1 align="center">
+<h1 align="center">
   Hello there, I'm Guilherme!
   <img width="60" align="center" src="https://media.tenor.com/V1f62JgjcEsAAAAj/vibe-squirtle-tristan.gif">
 </h1>
