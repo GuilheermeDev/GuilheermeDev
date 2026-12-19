@@ -91,9 +91,9 @@ At **DevSquad** I review requirements, build and maintain manual and automated t
 
 ## ▪️ Currently learning
 
-- 🐍 Python for test automation and data work
-- 📊 Data analysis with Power BI
-- 🌐 Web development
+- 🎭 Advanced **Playwright + TypeScript** architecture (fixtures, network mocking, zero-flaky CI)
+- 🔌 **REST API**, JSON contract testing, and **SQL** validation
+- ⚡ **Performance testing (k6)** and **AI Evals**
 
 ---
 
